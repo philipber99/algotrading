@@ -13,7 +13,7 @@ The system was designed without AI assistance however much of the code was gener
 | Portfolio risk | [Risk GUI](https://github.com/philipber99/risk-gui-demo) | [Risk API](algotrading/risk/api/) | Risk calculations and middleware services for backend data. |
 | Stock analysis | [Stock Analysis GUI](https://github.com/philipber99/stock-gui-demo) | [Reference Data API](algotrading/refdata/api/) | Middleware services for backend data. |
 | Options analytics | [Volatility GUI](https://github.com/philipber99/vol-gui-demo) | [Options](algotrading/refdata/options/) | Option-chain collection, pricing, volatility surfaces, historical profiles, and spread screening. |
-| Trade execution | — | [Trading Engine](algotrading/trading/) | Automated order execution. |
+| Trade execution | [Trade Engine GUI](https://github.com/philipber99/trade_engine) | [Trading Engine](algotrading/trading/) | Automated order execution. |
 
 The Trading Engine code is 'unvarnished': it has no AI clean-up passes other than a security sweep to ensure no sensitive information is present in the code.
 
