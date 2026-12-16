@@ -128,11 +128,10 @@ explains how proposed American-option surface nodes are numerically validated.
 
 ## Trading Engine
 
-The trading package coordinates strategy evaluation and broker execution. It
-models a trade instruction, describing a desired entry and exit, separately from
-the broker orders used to carry it out. Its main areas include:
+The trading package contains a standalone process that enables algorithms to execute
+trades on market.
 
-- **Strategy integration and trade sizing.** Convert strategy results into long
+- **Strategy integration.** Convert strategy results into long
   and short trade instructions using configured position, gross, and net
   exposure limits, trading windows, and optional market-event and spread filters.
 - **Order lifecycle management.** Create entry and exit orders, schedule
@@ -141,9 +140,6 @@ the broker orders used to carry it out. Its main areas include:
 - **Order netting and fill allocation.** Group eligible market orders by symbol,
   offset opposing internal orders, submit the remaining net quantity to the
   broker, and allocate broker fills back to the original orders.
-- **Broker coordination.** Use a common broker interface with an included
-  Alpaca adapter, process streamed order notifications, and poll for order
-  updates to reconcile execution state.
 - **Persistence and reconciliation.** Maintain trade instructions, orders, and
   P&L records through cached MySQL-backed objects. Startup and shutdown checks
   performs local/remote state reconciliation as an operational failsafe.
