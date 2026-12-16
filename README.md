@@ -15,8 +15,6 @@ The system was designed without AI assistance however much of the code was gener
 | Options analytics | [Volatility GUI](https://github.com/philipber99/vol-gui-demo) | [Options](algotrading/refdata/options/) | Option-chain collection, pricing, volatility surfaces, historical profiles, and spread screening. |
 | Trade execution | [Trade Engine GUI](https://github.com/philipber99/trade_engine) | [Trading Engine](algotrading/trading/) | Automated order execution. |
 
-The Trading Engine code is 'unvarnished': it has no AI clean-up passes other than a security sweep to ensure no sensitive information is present in the code.
-
 ## Technology summary
 
 The wider trading system uses the following technologies:
