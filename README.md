@@ -4,7 +4,7 @@ This repository contains selected Python packages from a trading system I have d
 
 ![System Architecture](<images/Trading System Architecture.png>)
 
-The system was designed without AI assistance however much of the code was generated using ChatGPT Codex. I have included the Trading Engine package which pre-dates AI for generating code. 
+The system was designed without AI assistance however much of the code was generated using ChatGPT Codex.
 
 ## Examples
 
