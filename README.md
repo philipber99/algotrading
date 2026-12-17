@@ -14,6 +14,7 @@ The system was designed without AI assistance however much of the code was gener
 | Stock analysis | [Stock Analysis GUI](https://github.com/philipber99/stock-gui-demo) | [Reference Data API](algotrading/refdata/api/) | Middleware services for backend data. |
 | Options analytics | [Volatility GUI](https://github.com/philipber99/vol-gui-demo) | [Options](algotrading/refdata/options/) | Option-chain collection, pricing, volatility surfaces, historical profiles, and spread screening. |
 | Trade execution | [Trade Engine GUI](https://github.com/philipber99/trade_engine) | [Trading Engine](algotrading/trading/) | Automated order execution. |
+| Trend following | [Trends Agent GUI](https://github.com/philipber99/trends-algo) | — | Agent decisions, market trends, trading activity, and simulated P&L. |
 
 ## Technology summary
 
